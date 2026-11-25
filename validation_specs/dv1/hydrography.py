@@ -1,8 +1,7 @@
-from vrailang import *
 from validation_specs.domains import *
-from validation_specs.extents import Epsg3035Bounds
-
 from validation_specs.dv1 import administrative_units
+from validation_specs.extents import Epsg3035Bounds
+from vrailang import *
 
 begin_theme('HYDRO', 'hy')
 
