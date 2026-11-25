@@ -30,10 +30,15 @@ class road_link(feature):
     road_surface_category: varchar[length(255)]
     traffic_flow_direction: varchar[length(255)]
     access_restriction: varchar[length(255)]
-    restriction_for_vehicles: jsonb
+    maximum_height: varchar[length(255)]
+    maximum_length: varchar[length(255)]
+    maximum_width: varchar[length(255)]
+    maximum_total_weight: varchar[length(255)]
+    maximum_single_axle_weight: varchar[length(255)]
+    maximum_double_axle_weight: varchar[length(255)]
+    maximum_triple_axle_weight: varchar[length(255)]
     speed_limit: varchar[length(255)]
     condition_of_facility: varchar[length(255)]
-    link_to_road: varchar[length(255)]
     national_road_code: varchar[length(255)]
     european_route_number: varchar[length(255)]
     road_name: jsonb
@@ -94,10 +99,8 @@ class marker_post(feature):
     w_scale: varchar[length(80)]
     w_release: int4
     geom: PointZ[srid(3035)]
-    link_to_road: varchar[length(255)]
     code: varchar[length(255)]
     distance: varchar[length(255)]
-    w_link_to_national_road: varchar[length(255)]
 
 class railway_link(feature):
     objectid: uuid[primary_key, notnull]
@@ -264,7 +267,6 @@ class port_point(feature):
     label: varchar[length(255)]
     un_locode: varchar[length(255)]
     tent_network: varchar[length(255)]
-
 #endregion
 
 #region Derived featureclasses
