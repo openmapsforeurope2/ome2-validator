@@ -13,14 +13,14 @@ The Docker image can be built by running the command below
 from the root of this repository:
 
 ```sh
-docker build -f Dockerfile . -t eurogeographics/ome2-validator:latest
+docker build -f Dockerfile . -t openmapsforeurope2/ome2-validator:latest
 ```
 
 If the image has been successfully built,
 running the command should show the tool's help message:
 
 ```sh
-docker run --rm -it eurogeographics/ome2-validator
+docker run --rm -it openmapsforeurope2/ome2-validator
 ```
 
 ## Published Docker images
@@ -70,7 +70,7 @@ docker run --rm ghcr.io/openmapsforeurope2/ome2-validator:v26.11.16.0
 Once the Docker image has been built, the validator tool can be run with a command like the one below:
 
 ```sh
-docker run --rm -it --add-host host.docker.internal:host-gateway -v "$(pwd):/pwd" eurogeographics/ome2-validator /pwd/validation_parameters.jsonc
+docker run --rm -it --add-host host.docker.internal:host-gateway -v "$(pwd):/pwd" openmapsforeurope2/ome2-validator /pwd/validation_parameters.jsonc
 ```
 
 This command consists of several parts:
@@ -81,7 +81,7 @@ This command consists of several parts:
 4. `--add-host host.docker.internal:host-gateway` to expose the host machine running Docker as `host.docker.internal` to the validator tool within the container.
    Note that within the container `127.0.0.1` *does not* refer to the host machine, but to the container itself.
 5. `-v "$(pwd):/pwd"` to mount the current working directory as `/pwd` within the container.
-6. The name of the Docker image: `eurogeographics/ome2-validator`.
+6. The name of the Docker image: `openmapsforeurope2/ome2-validator`.
 7. The path to the file `/pwd/validation_parameters.jsonc` that contains the validation parameters for the validation run.
    These parameters indicate, e.g., the location of the input data,
    which validation checks to perform and where to store the results.
