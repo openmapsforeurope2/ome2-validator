@@ -1,6 +1,10 @@
-from vrailang import *
-from validation_specs.domains import LandCoverTypeValue, MaritimeZoneTypeValue, CountryCodeValue
+from validation_specs.domains import (
+    CountryCodeValue,
+    LandCoverTypeValue,
+    MaritimeZoneTypeValue,
+)
 from validation_specs.extents import Epsg3035Bounds
+from vrailang import *
 
 begin_theme('ADMIN', 'au')
 
