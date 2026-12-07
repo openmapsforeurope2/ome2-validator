@@ -24,8 +24,7 @@ WORKDIR /app
 
 
 # Note: the file EXTERNALLY-MANAGED prevents pip3 from installing packages
-RUN rm /usr/lib/python3.12/EXTERNALLY-MANAGED && \
-    pip3 install -r requirements.txt
+RUN pip3 install --break-system-packages -r requirements.txt
 
 # Set entrypoint and default argument
 USER ubuntu

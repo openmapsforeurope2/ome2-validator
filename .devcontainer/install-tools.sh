@@ -1,10 +1,10 @@
 #!/bin/sh
 
 # Install dev dependencies:
-python3 -m pip install qgis-stubs
+python3 -m pip install --break-system-packages qgis-stubs
 
 # Install pyright for additional dev analysis
-python3 -m pip install pyright
+python3 -m pip install --break-system-packages pyright
 
 # Patch in additional type hints
 cat << EOF | sed -i '/class Commands(BaseCommands, ABC)/r /dev/stdin' /usr/local/lib/python3.12/dist-packages/pydapper/commands.py
