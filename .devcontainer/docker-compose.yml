@@ -2,7 +2,7 @@ name: ome2-validator-devcontainer
 
 services:
   validator:
-    image: eurogeographics/ome2-validator
+    image: openmapsforeurope2/ome2-validator
     build:
       context: ..
       dockerfile: Dockerfile
